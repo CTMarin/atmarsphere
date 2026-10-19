@@ -1,0 +1,9 @@
+pub const TIMESTAMP: &str = "timestamp";
+pub const LMST_SOL: &str = "lmst_sol";
+pub const LTST_SOL: &str = "ltst_sol";
+pub const LMST_SECONDS: &str = "lmst_seconds";
+pub const LTST_SECONDS: &str = "ltst_seconds";
+pub const PRESSURE_PA: &str = "pressure_pa";
+pub const PRESSURE_UNCERTAINTY_PA: &str = "pressure_uncertainty_pa";
+pub const PRESSURE_OSCILLATOR_OK: &str = "pressure_oscillator_ok";
+pub const PRESSURE_SHADOW_EFFECT_OK: &str = "pressure_shadow_effect_ok";
