@@ -50,7 +50,7 @@ pub fn ingest_directory(
 pub fn ingest_file(input: &Path, output_path: &Path) -> Result<(), AtmarsphereError> {
     let records: Vec<Record> = parse_tab_file(input)?;
     let mut dataframe: DataFrame = records_to_dataframe(&records)?;
-    write_parquet(&mut dataframe, &output_path)?;
+    write_parquet(&mut dataframe, output_path)?;
 
     Ok(())
 }

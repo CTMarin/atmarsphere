@@ -2,14 +2,21 @@
 name = "atmarsphere"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 
 [dependencies]
+base64 = "0.23.1"
 csv = "1.4.0"
 env_logger = "0.11.11"
 glob = "0.3.4"
 log = "0.4.34"
-polars = { version = "0.55.2", features = ["parquet", "lazy"] }
+plotters = "0.3.7"
+polars = { version = "0.55.2", features = ["parquet", "lazy", "round_series", "abs"] }
 thiserror = "2.0.21"
 
 [dev-dependencies]
 tempfile = "3.27.0"
+
+[profile.dev.package."*"]
+opt-level = 3
+debug = false

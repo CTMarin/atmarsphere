@@ -2,3 +2,6 @@
 /data/
 .ipynb_checkpoints/
 .DS_Store
+ROADMAP.md
+/figures
+/articles/

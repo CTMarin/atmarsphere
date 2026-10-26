@@ -34,4 +34,7 @@ pub enum AtmarsphereError {
 
     #[error("invalid file name: {0}")]
     InvalidFileName(PathBuf),
+
+    #[error("plot error: {0}")]
+    Plot(String),
 }
